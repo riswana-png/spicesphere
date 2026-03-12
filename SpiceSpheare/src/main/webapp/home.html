@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SpiceSphere - Home</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Arial, sans-serif;
+}
+
+/* FULL PAGE BACKGROUND */
+body{
+    min-height:100vh;
+    background:
+        linear-gradient(rgba(61,34,19,0.75),
+                        rgba(61,34,19,0.75)),
+        url('spices.jpg');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+/* NAVBAR */
+nav{
+    background:linear-gradient(90deg,#3b1f14,#5a2d1a);
+    padding:18px 60px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    box-shadow:0 4px 12px rgba(0,0,0,0.25);
+}
+
+.logo{
+    font-size:24px;
+    color:#ffcc80;
+    font-weight:bold;
+}
+
+nav a{
+    color:#fff3e0;
+    margin-left:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffb74d;
+}
+
+/* HERO SECTION */
+.container{
+    text-align:center;
+    padding:160px 20px;
+    color:#fffaf3;
+}
+
+.container h1{
+    font-size:52px;
+    margin-bottom:15px;
+    text-shadow:2px 2px 8px rgba(0,0,0,0.4);
+}
+
+.container p{
+    font-size:20px;
+    margin-bottom:35px;
+    color:#ffe0b2;
+}
+
+/* BUTTON */
+.btn{
+    padding:14px 40px;
+    background:linear-gradient(45deg,#ff9800,#ffc107);
+    border:none;
+    border-radius:35px;
+    font-size:16px;
+    cursor:pointer;
+    color:#3b1f14;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.07);
+    box-shadow:0 10px 25px rgba(0,0,0,0.35);
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    nav{
+        padding:15px 25px;
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .container h1{
+        font-size:36px;
+    }
+
+    .container p{
+        font-size:16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <span class="logo">🌶 SpiceSphere</span>
+    <div>
+        <a href="home.html">Home</a>
+        <a href="login">Login</a>
+        <a href="register">Register</a>
+    </div>
+</nav>
+
+<div class="container">
+    <h1>Welcome to SpiceSphere</h1>
+    <p>Pure spices directly from trusted farmers</p>
+    <button class="btn">Shop Now</button>
+</div>
+
+</body>
+</html>

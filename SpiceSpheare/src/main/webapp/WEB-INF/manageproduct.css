@@ -1,0 +1,83 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+}
+
+/* Navbar */
+.ViewProductsNav{
+    background:#2c3e50;
+    color:white;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.ViewProductsNavHeading{
+    font-size:22px;
+}
+
+.ViewProductsNavContainer a{
+    color:white;
+    text-decoration:none;
+    background:#3498db;
+    padding:8px 14px;
+    border-radius:5px;
+}
+
+.ViewProductsNavContainer a:hover{
+    background:#2980b9;
+}
+
+/* Page Container */
+.ViewProductsBodyContainer{
+    width:90%;
+    margin:30px auto;
+}
+
+/* Table Styling */
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+th{
+    background:#34495e;
+    color:white;
+    padding:12px;
+    
+}
+
+td{
+    padding:10px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+    background:#f1f1f1;
+}
+
+/* Delete Button */
+button{
+    background:#e74c3c;
+    color:white;
+    border:none;
+    padding:6px 12px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#c0392b;
+}

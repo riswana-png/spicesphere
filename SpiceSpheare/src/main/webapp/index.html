@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>:: Login ::</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Arial, sans-serif;
+}
+
+/* Background */
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+        linear-gradient(rgba(61,34,19,0.85), rgba(61,34,19,0.85)),
+        url('spices.jpg');
+    background-size:cover;
+    background-position:center;
+}
+
+/* Login Box */
+.login-box{
+    width:360px;
+    padding:40px 35px;
+    border-radius:22px;
+    background:rgba(255,250,243,0.95);
+    backdrop-filter:blur(10px);
+    box-shadow:0 25px 50px rgba(0,0,0,0.4);
+    transition:0.4s;
+}
+
+.login-box:hover{
+    transform:translateY(-6px);
+}
+
+/* Title */
+.login-box h1{
+    text-align:center;
+    margin-bottom:30px;
+    color:#3b1f14;
+    letter-spacing:1px;
+    font-weight:600;
+}
+
+/* Labels */
+label{
+    display:block;
+    margin-bottom:6px;
+    font-weight:600;
+    color:#5a2d1a;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"]{
+    width:100%;
+    padding:12px 15px;
+    margin-bottom:20px;
+    border-radius:12px;
+    border:1px solid #d7b899;
+    background:#fff;
+    transition:0.3s;
+}
+
+input:focus{
+    border-color:#ff9800;
+    box-shadow:0 0 10px rgba(255,152,0,0.4);
+    outline:none;
+}
+
+/* Button */
+input[type="submit"]{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(45deg,#ff9800,#ffc107);
+    font-size:16px;
+    font-weight:bold;
+    color:#3b1f14;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+input[type="submit"]:hover{
+    transform:scale(1.05);
+    box-shadow:0 12px 28px rgba(0,0,0,0.35);
+}
+
+/* Extra Links */
+.extra{
+    text-align:center;
+    margin-top:18px;
+    font-size:14px;
+}
+
+.extra a{
+    text-decoration:none;
+    color:#8b4513;
+    font-weight:500;
+}
+
+.extra a:hover{
+    color:#ff9800;
+}
+
+/* Mobile Responsive */
+@media(max-width:420px){
+    .login-box{
+        width:90%;
+        padding:30px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+    <h1> Login</h1>
+
+    <form method="post" action="login">
+        <label>Username</label>
+        <input type="text" name="username" required>
+
+        <label>Password</label>
+        <input type="password" name="password" required>
+
+        <input type="submit" value="Login">
+
+        <div class="extra">
+            <a href="#">Forgot Password?</a> |
+            <a href="register">Sign Up</a>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>
